@@ -1,1 +1,1 @@
-Hej! Kodaren som kommer hjälpa till här är Christopher (Jonna Juice)! Detta kommer uppdateras med tiden då Krille uppdaterar! ;D
+Hej! Kodaren som kommer hjälpa till här är Christopher (Jonna Juice)! Detta kommer uppdateras med tiden då Krille uppdaterar! 
